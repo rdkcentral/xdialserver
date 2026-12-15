@@ -104,7 +104,7 @@ std::string GDialAppStatusCache::SearchAppStatusInCache(const char* app_name)
     return state;
 }
 
-bool GDialAppStatusCache::doIdExist(std::string id)
+bool GDialAppStatusCache::doIdExist(const std::string& id)
 {
     bool returnValue = false;
     GDIAL_LOGTRACE("Entering [%p] ...",ObjectCache);
