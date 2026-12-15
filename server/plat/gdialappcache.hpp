@@ -44,10 +44,10 @@ public:
         ObjectCache = nullptr;
     };
     std::string getAppCacheId(const char* app_name);
-    void setAppCacheId(std::string app_name,std::string id);
+    void setAppCacheId(const std::string& app_name,std::string id);
     AppCacheErrorCodes UpdateAppStatusCache(AppInfo* appEntry);
     std::string SearchAppStatusInCache(const char* app_name);
-    bool doIdExist(std::string id);
+    bool doIdExist(const std::string& id);
 
     void setService(GDialNotifier* service)
     {
