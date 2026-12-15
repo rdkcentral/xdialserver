@@ -170,7 +170,7 @@ public:
         return GDIAL_PROTOCOL_VERSION_STR;
     }
 
-    GDialErrorCode activationChanged(std::string status, std::string friendlyName)
+    GDialErrorCode activationChanged(const std::string& status, const std::string& friendlyName)
     {
         GDIAL_LOGTRACE("Entering ...");
         GDialErrorCode error = GDIAL_CAST_ERROR_INTERNAL;
