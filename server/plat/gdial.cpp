@@ -512,7 +512,8 @@ map<string,string> parse_query(const char* query_string) {
 
 static bool is_authorized_system_action(const map<string,string>& parsed_query) {
     const char *system_key = getenv("SYSTEM_SLEEP_REQUEST_KEY");
-    auto supplied = parsed_query.find("key");
+    static const string queryKey("key");
+    auto supplied = parsed_query.find(queryKey);
     if (!system_key || system_key[0] == '\0' || supplied == parsed_query.end()) {
         return false;
     }
