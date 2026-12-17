@@ -1,4 +1,4 @@
-name: PR - Validate Backport Target (centralised)
+name: pr_body_validation
 
 on:
   pull_request:
@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   validate:
-    uses: rdkcentral/build_tools_workflows/.github/workflows/pr-validate-release.yml@develop
+    uses: rdkcentral/build_tools_workflows/.github/workflows/pr_body_validation.yml@develop

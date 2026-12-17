@@ -1,4 +1,4 @@
-name: backport PR (centralised)
+name: multi_branch_cherry_pick
 
 on:
   pull_request:
@@ -11,4 +11,4 @@ permissions:
 jobs:
   backport:
     if: github.event.pull_request.merged == true
-    uses: rdkcentral/build_tools_workflows/.github/workflows/backport.yml@develop
+    uses: rdkcentral/build_tools_workflows/.github/workflows/multi_branch_cherry_pick.yml@develop
