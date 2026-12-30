@@ -82,7 +82,7 @@ public:
         return false;
     }
 
-    AppCacheErrorCodes insert(std::string id, AppInfo* entry)
+    AppCacheErrorCodes insert(const std::string& id, AppInfo* entry)
     {
         GDIAL_LOGTRACE("Entering ...");
         std::lock_guard<std::mutex> lock(objectsMutex);

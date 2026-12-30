@@ -39,7 +39,7 @@ std::string GDialAppStatusCache :: getAppCacheId(const char* app_name)
     }
 }
 
-void GDialAppStatusCache :: setAppCacheId(std::string app_name,std::string id)
+void GDialAppStatusCache :: setAppCacheId(const std::string& app_name,std::string id)
 {
     GDIAL_LOGTRACE("Entering ...");
     if(!strcmp(app_name.c_str(),"Netflix"))
@@ -104,7 +104,7 @@ std::string GDialAppStatusCache::SearchAppStatusInCache(const char* app_name)
     return state;
 }
 
-bool GDialAppStatusCache::doIdExist(std::string id)
+bool GDialAppStatusCache::doIdExist(const std::string& id)
 {
     bool returnValue = false;
     GDIAL_LOGTRACE("Entering [%p] ...",ObjectCache);
